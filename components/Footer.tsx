@@ -46,7 +46,7 @@ export default function Footer() {
               title={name}
               className="group flex size-10 items-center justify-center rounded-xl border border-border bg-muted/30 text-muted-foreground transition-all duration-200 hover:-translate-y-1 hover:border-foreground/30 hover:bg-accent hover:text-foreground"
             >
-              <Icon className="size-[18px] transition-transform group-hover:scale-110" />
+              <Icon className="size-4.5 transition-transform group-hover:scale-110" />
             </Link>
           ))}
         </div>

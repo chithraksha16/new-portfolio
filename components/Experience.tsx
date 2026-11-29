@@ -155,7 +155,7 @@ export default function Experience() {
                         key={point}
                         className="flex gap-2.5 font-sans text-[13px] leading-6 text-muted-foreground sm:text-sm sm:leading-6"
                       >
-                        <span className="mt-[9px] size-1 shrink-0 rounded-full bg-muted-foreground/70" />
+                        <span className="mt-2.25 size-1 shrink-0 rounded-full bg-muted-foreground/70" />
                         <span className="text-pretty">{point}</span>
                       </li>
                     ))}

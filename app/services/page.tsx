@@ -238,7 +238,7 @@ const page = () => {
                   className="group relative overflow-hidden rounded-xl border border-border bg-card p-5 transition-colors duration-300 hover:border-foreground/30 sm:p-6"
                 >
                   {/* Hover background glow */}
-                  <div className="pointer-events-none absolute -right-16 -top-16 size-40 rounded-full bg-foreground/[0.04] opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-100" />
+                  <div className="pointer-events-none absolute -right-16 -top-16 size-40 rounded-full bg-foreground/4 opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-100" />
 
                   <div className="relative flex items-start justify-between">
                     <motion.div
@@ -426,7 +426,7 @@ const page = () => {
                 ease: "easeInOut",
               }}
             >
-              <Globe className="size-48 text-muted-foreground/[0.06] sm:size-60" />
+              <Globe className="size-48 text-muted-foreground/6 sm:size-60" />
             </motion.div>
           </motion.div>
         </section>

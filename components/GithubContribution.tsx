@@ -15,7 +15,7 @@ export default function GitHubContributions() {
     <section className="w-full py-1">
       <div className="mx-auto max-w-6xl px-6">
         <div className="overflow-x-auto rounded-2xl border bg-background p-6">
-          <div className="flex min-w-[760px] justify-center">
+          <div className="flex min-w-190 justify-center">
             {isMounted ? (
               <GitHubCalendar
                 username="chithraksha16"
@@ -34,7 +34,7 @@ export default function GitHubContributions() {
                 }}
               />
             ) : (
-              <div className="h-[150px] w-full animate-pulse rounded-lg bg-muted/30" />
+              <div className="h-37.5 w-full animate-pulse rounded-lg bg-muted/30" />
             )}
           </div>
         </div>

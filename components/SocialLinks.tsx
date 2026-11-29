@@ -95,11 +95,11 @@ export default function SocialLinks() {
                     text-[#24272A] shadow-sm
                     transition-all duration-300
                     group-hover:border-transparent
-                    group-hover:bg-[var(--brand)]
+                    group-hover:bg-(--brand)
                     group-hover:text-white
                   "
                 >
-                  <Icon className="size-[18px]" />
+                  <Icon className="size-4.5" />
                 </div>
 
                 {/* Name and Handle */}

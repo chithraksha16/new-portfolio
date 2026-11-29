@@ -49,11 +49,11 @@ export default function Home() {
               <div
                 className="
                   rounded-full
-                  bg-gradient-to-br
+                  bg-linear-to-br
                   from-orange-400/50
                   via-slate-300/40
                   to-green-500/50
-                  p-[2px]
+                  p-0.5
                   dark:from-orange-400/40
                   dark:via-white/20
                   dark:to-green-500/40
@@ -161,7 +161,7 @@ export default function Home() {
                     text-blue-500
                     fill-blue-500
                     stroke-white
-                    sm:size-[28px]
+                    sm:size-7
                   "
                   strokeWidth={2.5}
                   aria-label="Verified"
@@ -200,7 +200,7 @@ export default function Home() {
                 >
                   <Volume2
                     size={18}
-                    className="sm:size-[19px]"
+                    className="sm:size-4.75"
                     strokeWidth={2.2}
                   />
                 </button>

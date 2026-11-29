@@ -248,7 +248,7 @@ export default function CommandMenu() {
           </button>
         </div>
 
-        <CommandList className="max-h-[420px] min-h-[250px] border-t px-2 py-3">
+        <CommandList className="max-h-105 min-h-62.5 border-t px-2 py-3">
           <CommandEmpty className="py-10 text-center text-sm text-muted-foreground">
             No results found.
           </CommandEmpty>
@@ -266,7 +266,7 @@ export default function CommandMenu() {
                   onSelect={() => navigate(item.href)}
                   className="flex h-11 cursor-pointer items-center gap-3 rounded-lg px-3"
                 >
-                  <Icon className="size-[18px] text-muted-foreground" />
+                  <Icon className="size-4.5 text-muted-foreground" />
 
                   <span>{item.label}</span>
 
@@ -295,7 +295,7 @@ export default function CommandMenu() {
                   onSelect={() => navigate(item.href)}
                   className="flex h-11 cursor-pointer items-center gap-3 rounded-lg px-3"
                 >
-                  <Icon className="size-[18px] text-muted-foreground" />
+                  <Icon className="size-4.5 text-muted-foreground" />
 
                   <span>{item.label}</span>
                 </CommandItem>
@@ -318,7 +318,7 @@ export default function CommandMenu() {
                   onSelect={() => handleSocialClick(item)}
                   className="flex  h-11 cursor-pointer items-center gap-3 rounded-lg px-3"
                 >
-                  <Icon className="size-[18px] text-muted-foreground" />
+                  <Icon className="size-4.5 text-muted-foreground" />
 
                   <span>{item.label}</span>
 

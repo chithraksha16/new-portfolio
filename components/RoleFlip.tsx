@@ -38,7 +38,7 @@ export default function RoleFlip({
           animate={{ rotateX: 0, opacity: 1, y: 0 }}
           exit={{ rotateX: -90, opacity: 0, y: -10 }}
           transition={{ duration: 0.5, ease: "easeInOut" }}
-          className="inline-block bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent"
+          className="inline-block bg-linear-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent"
           style={{ transformOrigin: "50% 50%" }}
         >
           {roles[index]}
