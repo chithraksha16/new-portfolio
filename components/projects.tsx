@@ -112,7 +112,7 @@ export default function Projects() {
             <div className="grid gap-4 px-4 sm:gap-5 sm:px-5 md:grid-cols-[0.9fr_1.1fr] md:items-start md:gap-6 md:px-6">
 
               {/* Project Image */}
-              <div className="relative aspect-[16/10] overflow-hidden rounded-lg border border-border bg-muted/30">
+              <div className="relative aspect-16/10 overflow-hidden rounded-lg border border-border bg-muted/30">
                 <Image
                   src={project.image}
                   alt={`${project.title} project preview`}
@@ -157,7 +157,7 @@ export default function Projects() {
                         key={feature}
                         className="flex gap-2.5 text-[13px] leading-5 text-muted-foreground sm:text-sm sm:leading-6"
                       >
-                        <span className="mt-[8px] size-1 shrink-0 rounded-full bg-muted-foreground/70" />
+                        <span className="mt-2 size-1 shrink-0 rounded-full bg-muted-foreground/70" />
                         <span className="text-pretty">{feature}</span>
                       </li>
                     ))}
