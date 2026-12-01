@@ -39,7 +39,10 @@ function Rich({ text }: { text: string }) {
     <>
       {text.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
         part.startsWith("**") ? (
-          <strong key={i} className="font-semibold text-foreground">
+          <strong
+            key={i}
+            className="font-semibold text-foreground"
+          >
             {part.slice(2, -2)}
           </strong>
         ) : (
@@ -53,7 +56,7 @@ function Rich({ text }: { text: string }) {
 function Dot() {
   return (
     <span
-      aria-hidden
+      aria-hidden="true"
       className="mt-[0.65em] size-1 shrink-0 rounded-full bg-muted-foreground/60"
     />
   );
@@ -64,7 +67,11 @@ export default function About() {
 
   const list: Variants = {
     hidden: {},
-    show: { transition: { staggerChildren: reduce ? 0 : 0.06 } },
+    show: {
+      transition: {
+        staggerChildren: reduce ? 0 : 0.06,
+      },
+    },
   };
 
   const row: Variants = {
@@ -72,15 +79,21 @@ export default function About() {
     show: {
       opacity: 1,
       y: 0,
-      transition: { duration: 0.4, ease: [0.22, 1, 0.36, 1] },
+      transition: {
+        duration: 0.4,
+        ease: [0.22, 1, 0.36, 1],
+      },
     },
   };
 
   return (
-    <section id="about" aria-labelledby="about-title" className="mt-3 w-full">
-
+    <section
+      id="about"
+      aria-labelledby="about-title"
+      className="mt-3 w-full overflow-hidden rounded-xl border border-border bg-card text-card-foreground shadow-sm transition-colors duration-300"
+    >
       {/* Header */}
-      <div className="flex items-center justify-between border-b border-border px-4 py-2 sm:px-5 md:px-6">
+      <div className="flex items-center justify-between border-b border-border bg-muted/30 px-4 py-3 sm:px-5 md:px-6">
         <h2
           id="about-title"
           className="font-heading text-2xl font-bold tracking-tight text-foreground sm:text-3xl md:text-4xl"
@@ -88,27 +101,29 @@ export default function About() {
           About
         </h2>
 
-        <span className="hidden font-sans text-[11px] text-muted-foreground sm:block">
+        <span className="hidden font-mono text-[11px] text-muted-foreground sm:block">
           ~/about
         </span>
       </div>
 
       {/* Content */}
-      <div className="px-4 py-3 sm:px-5 md:px-6">
+      <div className="px-4 py-4 sm:px-5 sm:py-5 md:px-6">
         <motion.ul
           variants={list}
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
-          className="space-y-2.5 font-sans text-[13px] leading-6 text-muted-foreground sm:space-y-3 sm:text-sm sm:leading-6 md:text-[15px] md:leading-7"
+          className="space-y-3 font-sans text-[13px] leading-6 text-muted-foreground sm:space-y-3.5 sm:text-sm sm:leading-7 md:text-[15px]"
         >
           {items.map((item, i) => (
             <motion.li
               key={i}
               variants={row}
-              className="flex items-start gap-2.5 sm:gap-3"
+              className="group flex items-start gap-3"
             >
-              <Dot />
+              <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-muted transition-colors duration-200 group-hover:bg-primary/10">
+                <span className="size-1.5 rounded-full bg-muted-foreground/60 transition-colors group-hover:bg-primary" />
+              </span>
 
               <div className="min-w-0 flex-1">
                 <p className="text-pretty">
@@ -133,17 +148,23 @@ export default function About() {
         </motion.ul>
 
         {/* Footer */}
-        <div className="mt-5 flex flex-col gap-2 border-t border-border pt-3 font-sans text-[11px] text-muted-foreground sm:flex-row sm:items-center sm:justify-between sm:text-xs">
-          <span>1 year experience · Full Stack · UI/UX · Freelance</span>
+        <div className="mt-6 flex flex-col gap-3 border-t border-border pt-4 font-sans text-[11px] text-muted-foreground sm:flex-row sm:items-center sm:justify-between sm:text-xs">
+          <span>
+            1 year experience <span className="mx-1">·</span>
+            Full Stack <span className="mx-1">·</span>
+            UI/UX <span className="mx-1">·</span>
+            Freelance
+          </span>
 
           <a
             href="#projects"
-            className="group flex items-center gap-1 text-foreground transition-opacity hover:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+            className="group inline-flex w-fit items-center gap-1.5 font-medium text-foreground transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
           >
             Explore my work
+
             <ArrowUpRight
-              size={13}
-              className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+              size={14}
+              className="transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
             />
           </a>
         </div>
