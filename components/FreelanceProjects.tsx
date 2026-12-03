@@ -142,7 +142,7 @@ export default function ProjectsPage() {
               <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
 
                 {/* Image */}
-                <div className="group relative aspect-[16/10] overflow-hidden rounded-xl border border-border bg-muted">
+                <div className="group relative aspect-16/10 overflow-hidden rounded-xl border border-border bg-muted">
 
                   <Image
                     src={project.image}
