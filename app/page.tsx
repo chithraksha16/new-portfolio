@@ -35,7 +35,7 @@ export default function Home() {
       <Container className="w-full min-h-screen max-w-4xl mx-auto">
         <section
           id="about"
-          className="w-full pt-12 sm:pt-16 md:pt-24"
+          className="w-full pt-17 sm:pt-19 md:pt-26"
         >
           {/* ================= IDENTITY ================= */}
           <div
