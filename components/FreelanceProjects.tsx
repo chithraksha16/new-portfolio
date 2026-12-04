@@ -80,9 +80,9 @@ const projects = [
 
 export default function ProjectsPage() {
   return (
-    <main className="min-h-screen bg-background text-foreground">
+    <main className="h-auto bg-background text-foreground">
 
-      <section className="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
+      <section className="mx-auto max-w-6xl px-5 pt-10 sm:px-8 lg:pt-15">
 
         {/* Heading */}
         <motion.div
