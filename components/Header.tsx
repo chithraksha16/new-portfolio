@@ -32,7 +32,7 @@ if(latest>20){
       <motion.div
       animate={{
         boxShadow:scrolled ? "var(--shadow-acerternity)" : "none",
-        width:scrolled ? "60%" : "100%",
+        width:scrolled ? "55%" : "100%",
         y:scrolled ? 10 :0,
       }}
       transition={{
