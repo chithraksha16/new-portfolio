@@ -39,7 +39,7 @@ const projects = [
     description:
       "A professional digital marketing agency website designed to strengthen brand identity, showcase marketing services, and help convert website visitors into potential clients.",
     image: "/ieoweb.webp",
-    demoUrl: "",
+    demoUrl: "https://YOUR-IEOWEB-URL.vercel.app",
     githubUrl: "",
     tags: [
       "Next.js",
@@ -63,7 +63,7 @@ const projects = [
     description:
       "A corporate website for a mechanical manufacturing and services company, showcasing its industrial capabilities, engineering expertise, and service offerings through a professional digital presence.",
     image: "/presign-mechanical.webp",
-    demoUrl: "",
+    demoUrl: "https://YOUR-PRESIGN-URL.vercel.app",
     githubUrl: "",
     tags: [
       "Next.js",
@@ -86,7 +86,7 @@ const projects = [
 
 export default function ProjectsPage() {
   return (
-    <main className="h-auto bg-background text-foreground">
+    <main className="min-h-screen bg-background text-foreground">
 
       <section className="mx-auto max-w-6xl px-5 pt-10 sm:px-8 lg:pt-15">
 
@@ -98,18 +98,19 @@ export default function ProjectsPage() {
           className="mb-16 max-w-2xl"
         >
           <p className="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-primary">
-            My Work
+            Real Work. Real Results.
           </p>
 
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
-            Featured Projects
+            Selected Client Work
             <span className="text-primary">.</span>
           </h1>
 
           <p className="mt-5 leading-relaxed text-muted-foreground">
-            A collection of projects where I turn ideas into
-            functional, responsive, and meaningful digital
-            experiences using modern technologies.
+            Explore websites I've designed and developed for businesses,
+            combining thoughtful UI/UX, modern technologies, and
+            performance-focused development to build digital experiences
+            that strengthen brands and turn visitors into customers.
           </p>
         </motion.div>
 
@@ -133,6 +134,10 @@ export default function ProjectsPage() {
               className="
                 sticky
                 mb-12
+                flex
+                min-h-[100vh]
+                flex-col
+                justify-center
                 overflow-hidden
                 rounded-2xl
                 border border-border
@@ -145,28 +150,69 @@ export default function ProjectsPage() {
                 lg:p-10
               "
             >
-              <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
+              <div className="grid items-center gap-6 lg:grid-cols-2 lg:gap-12">
 
-                {/* Image */}
-                <div className="group relative aspect-16/10 overflow-hidden rounded-xl border border-border bg-muted">
+                {/* Project Image + Live Link */}
+                <div className="flex flex-col gap-4">
 
-                  <Image
-                    src={project.image}
-                    alt={project.title}
-                    fill
-                    priority={index === 0}
-                    sizes="(max-width: 1024px) 100vw, 50vw"
+                  <div className="group relative aspect-16/10 overflow-hidden rounded-xl border border-border bg-muted">
+
+                    <Image
+                      src={project.image}
+                      alt={project.title}
+                      fill
+                      priority={index === 0}
+                      sizes="(max-width: 1024px) 100vw, 50vw"
+                      className="
+                        object-cover
+                        transition-transform
+                        duration-700
+                        group-hover:scale-105
+                      "
+                    />
+
+                    <span className="absolute left-4 top-4 rounded-full border border-border bg-background/90 px-3 py-1 text-xs font-medium backdrop-blur">
+                      0{index + 1} / 0{projects.length}
+                    </span>
+
+                  </div>
+
+                  {/* Live Demo Below Image */}
+                  <Link
+                    href={project.demoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="
-                      object-cover
-                      transition-transform
-                      duration-700
-                      group-hover:scale-105
+                      group
+                      inline-flex
+                      w-fit
+                      items-center
+                      gap-2
+                      rounded-full
+                      bg-primary
+                      px-5
+                      py-2.5
+                      text-sm
+                      font-medium
+                      text-primary-foreground
+                      transition-all
+                      duration-300
+                      hover:opacity-85
                     "
-                  />
+                  >
+                    Live Demo
 
-                  <span className="absolute left-4 top-4 rounded-full border border-border bg-background/90 px-3 py-1 text-xs font-medium backdrop-blur">
-                    0{index + 1} / 0{projects.length}
-                  </span>
+                    <ExternalLink
+                      size={15}
+                      className="
+                        transition-transform
+                        duration-300
+                        group-hover:-translate-y-0.5
+                        group-hover:translate-x-0.5
+                      "
+                    />
+                  </Link>
+
                 </div>
 
                 {/* Project Details */}
@@ -186,31 +232,36 @@ export default function ProjectsPage() {
                   </p>
 
                   {/* Features */}
-                  <div className="mt-6">
+                  <div className="mt-5">
+
                     <h3 className="mb-3 text-sm font-semibold">
                       Key Features
                     </h3>
 
-                    <ul className="space-y-2.5">
+                    <ul className="space-y-2">
                       {project.features.map((feature) => (
                         <li
                           key={feature}
                           className="flex gap-3 text-sm leading-6 text-muted-foreground"
                         >
                           <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
+
                           {feature}
                         </li>
                       ))}
                     </ul>
+
                   </div>
 
                   {/* Technologies */}
-                  <div className="mt-6">
+                  <div className="mt-5">
+
                     <h3 className="mb-3 text-sm font-semibold">
                       Technologies
                     </h3>
 
                     <div className="flex flex-wrap gap-2">
+
                       {project.tags.map((tag) => (
                         <span
                           key={tag}
@@ -229,55 +280,38 @@ export default function ProjectsPage() {
                           {tag}
                         </span>
                       ))}
+
                     </div>
                   </div>
 
-                  {/* Project Links */}
-                  <div className="mt-7 flex flex-wrap items-center gap-3">
+                  {/* Source Code */}
+                  {project.githubUrl && (
+                    <div className="mt-5">
 
-                    {project.demoUrl && (
-                      <Link
-                        href={project.demoUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="
-                          inline-flex items-center gap-2
-                          rounded-full
-                          bg-primary
-                          px-5 py-2.5
-                          text-sm font-medium
-                          text-primary-foreground
-                          transition-opacity
-                          hover:opacity-85
-                        "
-                      >
-                        Live Demo
-                        <ExternalLink size={15} />
-                      </Link>
-                    )}
-
-                    {project.githubUrl && (
                       <Link
                         href={project.githubUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="
-                          inline-flex items-center gap-2
+                          inline-flex
+                          items-center
+                          gap-2
                           rounded-full
                           border border-border
                           px-5 py-2.5
-                          text-sm font-medium
+                          text-sm
+                          font-medium
                           transition-colors
                           hover:bg-muted
                         "
                       >
-                        <ArrowUpRight size={16} />
                         Source Code
-                        <ArrowUpRight size={15} />
+                        <ArrowUpRight size={16} />
                       </Link>
-                    )}
 
-                  </div>
+                    </div>
+                  )}
+
                 </div>
               </div>
             </motion.article>
