@@ -536,7 +536,7 @@ export default function Home() {
                 "repeating-linear-gradient(45deg, currentColor 0, currentColor 1px, transparent 1px, transparent 8px)",
             }}
           />
-           <section id="client">
+           <section id="clientprojects">
             <FreelanceProjects/>
           </section>
           <div

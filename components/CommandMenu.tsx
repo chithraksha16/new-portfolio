@@ -27,6 +27,7 @@ import {
   Mail,
   ArrowUpRight,
   Check,
+  UserRoundCheck
 } from "lucide-react";
 
 import {
@@ -105,6 +106,12 @@ const portfolioItems = [
     href: "/#experience",
     icon: BriefcaseBusiness,
     keywords: ["work", "internship", "career"],
+  },
+  {
+    label: " Client Projects",
+    href: "/#clientprojects",
+    icon: UserRoundCheck,
+    keywords: ["work", "client", "development","design"],
   },
   {
     label: "Projects",
