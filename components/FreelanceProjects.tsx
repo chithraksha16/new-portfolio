@@ -98,13 +98,12 @@ export default function ProjectsPage() {
           className="mb-16 max-w-2xl"
         >
           <p className="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-primary">
-            Real Work. Real Results.
+            Real Work. Real Results
           </p>
 
-          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
+          <h2 className="sm:text-3xl md:text-4xl text-2xl font-bold tracking-tight ">
             Selected Client Work
-            <span className="text-primary">.</span>
-          </h1>
+          </h2>
 
           <p className="mt-5 leading-relaxed text-muted-foreground">
             Explore websites I've designed and developed for businesses,
