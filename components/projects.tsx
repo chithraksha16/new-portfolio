@@ -40,7 +40,7 @@ const projects = [
       "Pingme is a real-time chat app where users can text, share photos, upload profiles, and choose from 10+ themes.",
     image: "/pingme1.webp",
     demoUrl: "https://pingme-theta.vercel.app/",
-    githubUrl: "", // Add your GitHub repository URL
+    githubUrl: "YOUR_PINGME_GITHUB_URL",
     tags: [
       "React.js",
       "Node.js",
@@ -61,8 +61,8 @@ const projects = [
     description:
       "Ask questions, post ideas, or share facts—Interest-tok brings people together to comment, discuss, and like what matters to them.",
     image: "/intrest-tok.webp",
-    demoUrl: "", // Add your live website URL
-    githubUrl: "", // Add your GitHub repository URL
+    demoUrl: "YOUR_INTEREST_TOK_LIVE_URL",
+    githubUrl: "YOUR_INTEREST_TOK_GITHUB_URL",
     tags: [
       "React.js",
       "Node.js",
@@ -178,33 +178,39 @@ export default function Projects() {
                 {/* Live Demo & Source Code */}
                 <div className="mt-4 flex flex-wrap items-center gap-2">
 
-                  {project.demoUrl && (
-                    <Link
-                      href={project.demoUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`View ${project.title} live demo`}
-                      className="inline-flex items-center gap-1.5 rounded-md bg-foreground px-3 py-2 text-xs font-medium text-background transition-all duration-200 hover:-translate-y-0.5 hover:opacity-80"
-                    >
-                      <ExternalLink className="size-3.5" />
-                      Live Demo
-                      <ArrowUpRight className="size-3" />
-                    </Link>
-                  )}
+                  <Link
+                    href={project.demoUrl.startsWith("https://") ? project.demoUrl : "#"}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`View ${project.title} live demo`}
+                    onClick={(e) => {
+                      if (!project.demoUrl.startsWith("https://")) {
+                        e.preventDefault();
+                      }
+                    }}
+                    className="inline-flex items-center gap-1.5 rounded-md bg-foreground px-3 py-2 text-xs font-medium text-background transition-all duration-200 hover:-translate-y-0.5 hover:opacity-80"
+                  >
+                    <ExternalLink className="size-3.5" />
+                    Live Demo
+                    <ArrowUpRight className="size-3" />
+                  </Link>
 
-                  {project.githubUrl && (
-                    <Link
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`View ${project.title} source code`}
-                      className="inline-flex items-center gap-1.5 rounded-md border border-border bg-background px-3 py-2 text-xs font-medium text-foreground transition-all duration-200 hover:-translate-y-0.5 hover:bg-accent hover:text-accent-foreground"
-                    >
-                      <FaGithub className="size-3.5" />
-                      Source Code
-                      <ArrowUpRight className="size-3" />
-                    </Link>
-                  )}
+                  <Link
+                    href={project.githubUrl.startsWith("https://") ? project.githubUrl : "#"}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`View ${project.title} source code`}
+                    onClick={(e) => {
+                      if (!project.githubUrl.startsWith("https://")) {
+                        e.preventDefault();
+                      }
+                    }}
+                    className="inline-flex items-center gap-1.5 rounded-md border border-border bg-background px-3 py-2 text-xs font-medium text-foreground transition-all duration-200 hover:-translate-y-0.5 hover:bg-accent hover:text-accent-foreground"
+                  >
+                    <FaGithub className="size-3.5" />
+                    Source Code
+                    <ArrowUpRight className="size-3" />
+                  </Link>
 
                 </div>
               </div>
@@ -212,15 +218,6 @@ export default function Projects() {
           </article>
         ))}
       </div>
-
-      {/* Bottom Pattern */}
-      <div
-        className="h-8 w-full border-y border-gray-200 text-gray-300 dark:border-white/10 dark:text-white/10"
-        style={{
-          backgroundImage:
-            "repeating-linear-gradient(45deg, currentColor 0, currentColor 1px, transparent 1px, transparent 8px)",
-        }}
-      />
     </section>
   );
 }
