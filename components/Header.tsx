@@ -39,7 +39,7 @@ const Header = () => {
               ? "var(--shadow-acerternity)"
               : "none",
             width: scrolled ? "55%" : "100%",
-            y: scrolled ? 10 : 0,
+  y: scrolled ? 10 : 0,
           }}
           transition={{
             duration: 0.3,
@@ -47,12 +47,11 @@ const Header = () => {
           }}
           className="
             w-full fixed max-w-4xl
-            bg-white/80 dark:bg-neutral-950/80
+            bg-white/80 dark:bg-neutral-950/10
             text-neutral-900 dark:text-white
           backdrop-blur-xl
-          
             inset-x-0 top-0 mx-auto z-50
-            h-16 p-5 rounded-full
+            h-16 p-5  rounded-full
             flex justify-between items-center mt-2
           "
         >
