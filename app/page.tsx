@@ -14,6 +14,7 @@ import {
   Phone,
   Volume2,
 } from "lucide-react";
+
 import Link from "next/link";
 import SocialLinks from "@/components/SocialLinks";
 import About from "@/components/About";
@@ -536,7 +537,7 @@ export default function Home() {
                 "repeating-linear-gradient(45deg, currentColor 0, currentColor 1px, transparent 1px, transparent 8px)",
             }}
           />
-           <section id="clientprojects">
+          <section id="clientprojects">
             <FreelanceProjects/>
           </section>
           <div
@@ -557,8 +558,21 @@ export default function Home() {
           <section id="projects">
             <Projects/>
           </section>
-         
-
+          <div
+            className="
+              h-8
+              w-full
+              border-y
+              border-gray-200
+              text-gray-300
+              dark:border-white/10
+              dark:text-white/10
+            "
+            style={{
+              backgroundImage:
+                "repeating-linear-gradient(45deg, currentColor 0, currentColor 1px, transparent 1px, transparent 8px)",
+            }}
+          />
       </Container>
     </div>
   );

@@ -3,6 +3,7 @@ import {IBM_Plex_Sans,Inter } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { Providers } from "@/components/Providers";
 
 
 const inter=Inter({
@@ -87,10 +88,19 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${inter.variable}  ${ibmplexsans.variable}  h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-neutral-100 dark:bg-neutral-700">
+       <head>
+        <meta
+          name="theme-color"
+          content="#ffffff"
+        />
+      </head>
+      <body className="min-h-full flex flex-col">
+        <Providers>
         <Header/>
         {children}
         <Footer/>
+        </Providers>
+        
         </body>
     </html>
   );

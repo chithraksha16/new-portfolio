@@ -139,3 +139,55 @@
     @apply font-sans;
     }
 }
+
+
+
+
+/* PullCord hint */
+.cord-hint {
+  position: fixed;
+  top: calc(var(--pullcord-top, 0px) + 172px);
+  right: calc(var(--pullcord-right, 7rem) + 52px);
+  z-index: calc(var(--pullcord-z, 5) - 1);
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  color: var(--muted-foreground);
+  white-space: nowrap;
+  pointer-events: none;
+  animation: cord-hint-in 0.5s 1.8s ease both;
+}
+
+.cord-hint-text {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 0.95;
+  text-align: right;
+}
+
+.cord-hint-arrow {
+  flex: none;
+  transform: rotate(16deg);
+  transform-origin: center;
+}
+
+@keyframes cord-hint-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cord-hint {
+    animation: none;
+  }
+}
+
+@media (width < 47.5rem) {
+  .cord-hint {
+    display: none;
+  }
+}
