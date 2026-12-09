@@ -203,14 +203,19 @@ const itemVariants = {
 
 export default function TechStack() {
   return (
-    <section id="stack" className="w-full py-4">
-      <div className="mx-auto max-w-5xl px-6">
+    <section id="stack" className="w-full ">
+      <div className="mx-auto max-w-5xl">
 
         {/* Heading */}
-        <h2 className="mb-8 text-4xl font-bold tracking-tight">
+        <div className="flex w-full items-center justify-between border-b border-border px-4 py-3 sm:px-5 md:px-6 mb-4">
+        <h2 className="mb-3 text-4xl font-bold tracking-tight">
           Tech Stack
         </h2>
-
+        <span className="hidden font-mono text-[11px] text-muted-foreground sm:block">
+    ~/skills
+  </span>
+</div>
+        <div className="px-5">
         {/* Skills */}
         <motion.div
           variants={containerVariants}
@@ -311,6 +316,7 @@ export default function TechStack() {
             );
           })}
         </motion.div>
+        </div>
       </div>
     </section>
   );

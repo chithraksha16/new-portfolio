@@ -90,10 +90,10 @@ export default function About() {
     <section
       id="about"
       aria-labelledby="about-title"
-      className="mt-3 w-full overflow-hidden rounded-xl border border-border bg-card text-card-foreground shadow-sm transition-colors duration-300"
+      className="mt-3 w-full overflow-hidden  border border-border  shadow-sm transition-colors duration-300"
     >
       {/* Header */}
-      <div className="flex items-center justify-between border-b border-border bg-muted/30 px-4 py-3 sm:px-5 md:px-6">
+      <div className="flex items-center justify-between border-b border-border  px-4 py-3 sm:px-5 md:px-6">
         <h2
           id="about-title"
           className="font-heading text-2xl font-bold tracking-tight text-foreground sm:text-3xl md:text-4xl"

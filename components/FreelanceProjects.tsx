@@ -86,26 +86,31 @@ const projects = [
 
 export default function ProjectsPage() {
   return (
-    <main className="min-h-screen bg-background text-foreground">
+    <main className="min-h-screen ">
 
-      <section className="mx-auto max-w-6xl px-5 pt-10 sm:px-8 lg:pt-15">
+      <section className="mx-auto max-w-6xl  pt-4">
 
         {/* Heading */}
         <motion.div
           initial={{ opacity: 0, y: 25 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="mb-16 max-w-2xl"
+          className="mb-16  "
         >
-          <p className="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-primary">
+          {/* <p className="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-primary">
             Real Work. Real Results
-          </p>
+          </p> */}
+         <div className="flex w-full items-center justify-between border-b border-border px-4 py-3 sm:px-5 md:px-6">
+  <h2 className="font-heading text-2xl font-bold tracking-tight text-foreground sm:text-3xl md:text-4xl">
+    Selected Client Work
+  </h2>
 
-          <h2 className="sm:text-3xl md:text-4xl text-2xl font-bold tracking-tight ">
-            Selected Client Work
-          </h2>
+  <span className="hidden font-mono text-[11px] text-muted-foreground sm:block">
+    ~/client-projects
+  </span>
+</div>
 
-          <p className="mt-5 leading-relaxed text-muted-foreground">
+          <p className="mt-5 leading-relaxed text-muted-foreground px-4 ">
             Explore websites I've designed and developed for businesses,
             combining thoughtful UI/UX, modern technologies, and
             performance-focused development to build digital experiences
