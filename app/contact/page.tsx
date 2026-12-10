@@ -94,7 +94,7 @@ export default function ContactPage() {
   return (
     <MotionConfig reducedMotion="user">
       <main className="w-full overflow-hidden">
-        <Container className="py-10 sm:py-14">
+        <Container className="pt-10 sm:pt-14 pb-4">
           <div className="mx-auto max-w-4xl">
 
             {/* Hero Section */}
@@ -339,20 +339,25 @@ export default function ContactPage() {
                 </motion.div>
 
                 {/* Bottom Divider */}
-                <motion.div
-                  initial={{ opacity: 0, scaleX: 0.7 }}
-                  whileInView={{ opacity: 1, scaleX: 1 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.7 }}
-                  className="mt-12 h-8 w-full origin-center border-y border-gray-200 text-gray-300 dark:border-white/10 dark:text-white/10"
-                  style={{
-                    backgroundImage:
-                      "repeating-linear-gradient(45deg, currentColor 0, currentColor 1px, transparent 1px, transparent 8px)",
-                  }}
-                />
               </section>
             </div>
           </div>
+          <div
+            className="
+              h-8
+              mt-3
+              w-full
+              border-y
+              border-gray-200
+              text-gray-300
+              dark:border-white/10
+              dark:text-white/10
+            "
+            style={{
+              backgroundImage:
+                "repeating-linear-gradient(45deg, currentColor 0, currentColor 1px, transparent 1px, transparent 8px)",
+            }}
+          />
         </Container>
       </main>
     </MotionConfig>

@@ -204,7 +204,7 @@ const itemVariants = {
 export default function TechStack() {
   return (
     <section id="stack" className="w-full ">
-      <div className="mx-auto max-w-5xl">
+      <div className="mx-auto max-w-5xl pb-5">
 
         {/* Heading */}
         <div className="flex w-full items-center justify-between border-b border-border px-4 py-3 sm:px-5 md:px-6 mb-4">
