@@ -70,7 +70,7 @@ export function useSound(url: string) {
 
     if (!audioCtx || !buffer) return;
 
-    try {
+     try {
       if (audioCtx.state === "suspended") {
         await audioCtx.resume();
       }
@@ -78,11 +78,14 @@ export function useSound(url: string) {
       if (audioCtx.state !== "running") return;
 
       const source = audioCtx.createBufferSource();
+
       source.buffer = buffer;
       source.connect(audioCtx.destination);
       source.start(0);
     } catch (error) {
-      console.error("Failed to play sound:", error);
+      if (error instanceof Error && error.name !== "AbortError") {
+        console.error("Failed to play sound:", error);
+      }
     }
   }, []);
 
