@@ -12,6 +12,7 @@ type Skill =
       name: string;
       image: string;
       icon?: never;
+      className?: string;
     };
 
 const skills: Skill[] = [
@@ -147,10 +148,11 @@ const skills: Skill[] = [
       "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg",
   },
   {
-    name: "Socket.IO",
-    image:
-      "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg",
-  },
+  name: "Socket.IO",
+  image:
+    "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg",
+  className: "dark:invert",
+},
 
   // ─────────────────────────────────────
   // Local custom icons
@@ -264,12 +266,13 @@ export default function TechStack() {
                     stiffness: 350,
                     damping: 18,
                   }}
-                  className="
-                    size-10
-                    object-contain
-                    transition-transform
-                    duration-200
-                  "
+                  className={`
+    size-10
+    object-contain
+    transition-transform
+    duration-200
+    ${"className" in skill ? skill.className ?? "" : ""}
+  `}
                 />
 
                 {/* Tooltip */}
