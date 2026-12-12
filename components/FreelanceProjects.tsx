@@ -14,7 +14,7 @@ const projects = [
     title: "Raviraj Dental Clinic",
     description:
       "A modern dental clinic website designed to build patient trust, showcase dental services, and make appointment enquiries easier through a clean, professional digital experience.",
-    image: "/raviraj-dental.webp",
+    image: "/rrdcimg.webp",
     demoUrl: "https://ravirajdentalclinic.com",
     githubUrl: "",
     tags: [
@@ -38,8 +38,8 @@ const projects = [
     title: "Ieoweb",
     description:
       "A professional digital marketing agency website designed to strengthen brand identity, showcase marketing services, and help convert website visitors into potential clients.",
-    image: "/ieoweb.webp",
-    demoUrl: "https://YOUR-IEOWEB-URL.vercel.app",
+    image: "/ieowebimg.webp",
+    demoUrl: "https://www.ieoweb.com/",
     githubUrl: "",
     tags: [
       "Next.js",
@@ -62,7 +62,7 @@ const projects = [
     title: "Presign Technology",
     description:
       "A corporate website for a mechanical manufacturing and services company, showcasing its industrial capabilities, engineering expertise, and service offerings through a professional digital presence.",
-    image: "/presign-mechanical.webp",
+    image: "/presignimg.webp",
     demoUrl: "https://YOUR-PRESIGN-URL.vercel.app",
     githubUrl: "",
     tags: [

@@ -86,6 +86,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${inter.variable}  ${ibmplexsans.variable}  h-full antialiased`}
     >
        <head>
