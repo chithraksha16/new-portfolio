@@ -17,6 +17,49 @@ const ibmplexsans=IBM_Plex_Sans({
   variable:"--font-ibmplexsans"
 })
 
+// JSON-LD Structured Data
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://chithraksha.in/#person",
+      name: "Chithraksha",
+      url: "https://chithraksha.in",
+      jobTitle: "Full Stack Developer & UI/UX Designer",
+      description:
+        "Freelancer and Full Stack Developer specializing in Next.js, React, Node.js, and modern web development, with Figma UI/UX design skills.",
+      sameAs: [
+        "https://github.com/chithraksha16",
+        "https://linkedin.com/in/chithraksha",
+      ],
+      knowsAbout: [
+        "Full Stack Development",
+        "Next.js",
+        "React",
+        "Node.js",
+        "TypeScript",
+        "MongoDB",
+        "MERN Stack",
+        "UI/UX Design",
+        "Figma",
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://chithraksha.in/#website",
+      url: "https://chithraksha.in",
+      name: "Chithraksha | Full Stack Developer",
+      description:
+        "Personal portfolio of Chithraksha, a Full Stack Developer and UI/UX Designer.",
+      publisher: {
+        "@id": "https://chithraksha.in/#person",
+      },
+      inLanguage: "en",
+    },
+  ],
+};
+
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://chithraksha.in"),
@@ -96,6 +139,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         />
       </head>
       <body className="min-h-full flex flex-col">
+         {/* JSON-LD Structured Data */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+          }}
+        />
         <Providers>
         <Header/>
         {children}
