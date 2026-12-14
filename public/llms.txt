@@ -1,0 +1,47 @@
+# Chithraksha
+
+> Personal portfolio of Chithraksha, a Full Stack Developer, UI Designer, and Freelancer.
+
+Chithraksha is a Full Stack Developer specializing in building modern, responsive, and scalable web applications. He works with React, Next.js, Node.js, TypeScript, and the MERN stack. He also designs user interfaces and experiences using Figma.
+
+## Website
+
+- Homepage: https://chithraksha.in/
+- Services: https://chithraksha.in/services
+- Contact: https://chithraksha.in/contact
+
+## About
+
+Chithraksha is a Full Stack Developer and UI Designer focused on building high-quality digital experiences, modern web applications, and responsive websites for businesses and startups.
+
+## Skills and Technologies
+
+- Frontend: HTML, CSS, JavaScript, TypeScript, React, Next.js
+- Backend: Node.js, Express.js,socket.io
+- Database: MongoDB, PostgreSQL,Sqllite
+- State Management: Redux, Zustand
+- ORM: Prisma
+- UI/UX Design: Figma
+- Styling: Tailwind CSS, Bootstrap
+- Tools: Git, GitHub, Docker, Vercel,Render,Railway
+
+## Services
+
+- Full Stack Web Development
+- Next.js Website Development
+- React Development
+- Business Website Development
+- Responsive Web Design
+- UI/UX Design with Figma
+
+## Projects
+
+Visit the portfolio homepage to explore Chithraksha's selected projects and client work.
+
+## Contact
+
+For freelance projects, collaborations, and professional opportunities:
+
+- Website: https://chithraksha.in/contact
+- GitHub: https://github.com/chithraksha16
+- LinkedIn: https://linkedin.com/in/chithraksha
