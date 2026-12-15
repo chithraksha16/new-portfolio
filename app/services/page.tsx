@@ -98,7 +98,7 @@ const services: Service[] = [
       "Design Systems",
       "User Experience Improvements",
     ],
-    technologies: ["Figma", "UI Design", "Prototyping", "Design Systems"],
+    technologies: ["Figma", "UI Design", "Prototypnig", "Design Systems"],
     span: "lg:col-span-7",
   },
 ];

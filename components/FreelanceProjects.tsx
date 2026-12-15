@@ -165,6 +165,7 @@ export default function ProjectsPage() {
                       src={project.image}
                       alt={project.title}
                       fill
+                      loading="eager"
                       priority={index === 0}
                       sizes="(max-width: 1024px) 100vw, 50vw"
                       className="
@@ -173,6 +174,7 @@ export default function ProjectsPage() {
                         duration-700
                         group-hover:scale-105
                       "
+                      
                     />
 
                     <span className="absolute left-4 top-4 rounded-full border border-border bg-background/90 px-3 py-1 text-xs font-medium backdrop-blur">
