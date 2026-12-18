@@ -364,7 +364,8 @@ export default function Home() {
 
             {/* Resume */}
             <Link
-              href="/resume.pdf"
+              href="/Chithraksha_Resume.pdf"
+              download="Chithraksha_Resume.pdf"
               className="
                 group
                 flex
@@ -382,7 +383,7 @@ export default function Home() {
                 <Download className="size-3.5" />
               </IconTile>
 
-              <span>Resume</span>
+              <span>Download Resume</span>
             </Link>
 
             {/* Website */}
