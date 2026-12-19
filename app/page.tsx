@@ -22,8 +22,8 @@ import GitHubContribution from "@/components/GithubContribution";
 import TechStack from "@/components/TechStack";
 import Experience from "@/components/Experience";
 import Education from "@/components/Education";
-import Projects from "@/components/Projects";
 import FreelanceProjects from "@/components/FreelanceProjects"
+import Projects from "@/components/Projects";
 
 export default function Home() {
   const playPronunciation = () => {
