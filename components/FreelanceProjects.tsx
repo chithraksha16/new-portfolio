@@ -84,7 +84,7 @@ const projects = [
   },
 ];
 
-export default function ProjectsPage() {
+export default function FreelanceProjects() {
   return (
     <main className="min-h-screen ">
 
