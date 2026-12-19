@@ -79,7 +79,7 @@ const projects = [
   },
 ];
 
-export default function Projects() {
+export default function PersonalProjects() {
   return (
     <section id="projects" className="mt-3 w-full">
 

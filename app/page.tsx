@@ -23,7 +23,8 @@ import TechStack from "@/components/TechStack";
 import Experience from "@/components/Experience";
 import Education from "@/components/Education";
 import FreelanceProjects from "@/components/FreelanceProjects"
-import Projects from "@/components/Projects";
+import PersonalProjects from "@/components/PersonalProjects";
+
 
 export default function Home() {
   const playPronunciation = () => {
@@ -557,7 +558,7 @@ export default function Home() {
             }}
           />
           <section id="projects">
-            <Projects/>
+            <PersonalProjects/>
           </section>
           <div
             className="
